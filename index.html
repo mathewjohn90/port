@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathew John | DevOps Engineer Portfolio</title>
+    
+    <!-- Meta Tags for SEO -->
+    <meta name="description" content="Portfolio of Mathew John, a DevOps Engineer specializing in scalable cloud infrastructure, automation, AWS, and CI/CD pipelines. MCA graduate passionate about secure and highly available solutions.">
+    <meta name="keywords" content="Mathew John, DevOps Engineer, Cloud Engineer, AWS, Terraform, CI/CD, Docker, Kubernetes, India, Kerala, Ernakulam, Automation, Portfolio">
+    <meta name="author" content="Mathew John">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mathew John | DevOps Engineer Portfolio">
+    <meta property="og:description" content="Building scalable cloud infrastructure and automating everything. Check out my skills, projects, and certifications.">
+    <meta property="og:url" content="https://mathewjohn.devops/">
+    <meta property="og:image" content="assets/og-preview.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Mathew John | DevOps Engineer & Cloud Enthusiast">
+    <meta property="twitter:description" content="Building scalable cloud infrastructure and automating everything.">
+
+    <!-- Google Fonts: Poppins (Body) & Rajdhani/Orbitron (Headings) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Poppins:wght@300;400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icon Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    
+    <!-- Local CSS Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress" class="scroll-progress-bar"></div>
+
+    <!-- Custom Neon Cursor -->
+    <div class="custom-cursor-dot" id="cursor-dot"></div>
+    <div class="custom-cursor-outline" id="cursor-outline"></div>
+
+    <!-- Futuristic Preloader Screen -->
+    <div id="preloader" class="preloader-overlay">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">MJ</span>
+                <span class="logo-bracket">/&gt;</span>
+            </div>
+            <div class="preloader-spinner-wrapper">
+                <div class="preloader-spinner"></div>
+                <div class="preloader-spinner-inner"></div>
+            </div>
+            <div class="preloader-status">
+                <span class="status-prefix">[SYS]</span> <span class="status-msg">Initializing DevOps environment...</span>
+            </div>
+            <div class="preloader-terminal-lines">
+                <p class="terminal-line">&gt; loading security modules... OK</p>
+                <p class="terminal-line">&gt; connecting to aws-cloud-infra... CONNECTED</p>
+                <p class="terminal-line">&gt; mounting docker volume... SUCCESS</p>
+                <p class="terminal-line">&gt; compiling portfolio-server... 100%</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Sticky Navbar -->
+    <header class="navbar-header" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" id="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-name">MATHEW_JOHN</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link active">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Dark/Light Mode" title="Toggle cyber mode">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+
+                <!-- CV Download Link -->
+                <a href="#contact" class="btn btn-neon-outline nav-cv-btn">
+                    <span class="btn-text">Download CV</span>
+                    <i class="fa-solid fa-download"></i>
+                </a>
+
+                <!-- Mobile Menu Button (Hamburger) -->
+                <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer">
+        <ul class="mobile-nav-list">
+            <li><a href="#about" class="mobile-nav-link">About</a></li>
+            <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+            <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+            <li><a href="#education" class="mobile-nav-link">Education</a></li>
+            <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+            <li><a href="#services" class="mobile-nav-link">Services</a></li>
+            <li><a href="#certifications" class="mobile-nav-link">Certifications</a></li>
+            <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+            <li class="drawer-action-item">
+                <a href="#contact" class="btn btn-neon-glow w-full">
+                    <span class="btn-text">Download CV</span>
+                    <i class="fa-solid fa-download"></i>
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Hero Section with Particles Background -->
+    <section id="hero" class="hero-section">
+        <!-- Particles.js Canvas -->
+        <div id="particles-js" class="particles-bg"></div>
+        
+        <!-- Glowing background blobs -->
+        <div class="blob blob-blue"></div>
+        <div class="blob blob-purple"></div>
+
+        <div class="hero-container container">
+            <div class="hero-content">
+                <div class="hero-tagline-badge" data-aos="fade-down" data-aos-duration="1000">
+                    <span class="badge-dot"></span>
+                    <span class="badge-text">SYSTEM STATUS: OPERATIONAL</span>
+                </div>
+                
+                <h1 class="hero-title" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                    Hi, I am <span class="highlight-neon">Mathew John</span>
+                </h1>
+                
+                <h2 class="hero-subtitle" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+                    I'm a <span id="typed-text" class="typed-text"></span>
+                </h2>
+                
+                <p class="hero-desc" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
+                    Building Scalable Cloud Infrastructure & Automating Everything. MCA graduate specializing in cloud computing, software reliability, and modern DevOps methodologies.
+                </p>
+
+                <!-- Hero Actions Buttons -->
+                <div class="hero-actions-group" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="800">
+                    <a href="#contact" class="btn btn-neon-glow">
+                        <span class="btn-text">Hire Me</span>
+                        <i class="fa-solid fa-rocket-launch"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-neon-outline">
+                        <span class="btn-text">Contact Me</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </a>
+                </div>
+
+                <!-- Social Icons -->
+                <div class="hero-social-links" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="1000">
+                    <span class="social-label">CONNECT:</span>
+                    <a href="https://www.linkedin.com/in/mathew-john-0997b7404" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn Profile">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/mathew-john-placeholder" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub Profile">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="mailto:mj442827@gmail.com" class="social-icon-btn" aria-label="Email Address">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Glowing Profile Image Grid -->
+            <div class="hero-image-wrapper" data-aos="zoom-in" data-aos-duration="1200">
+                <div class="avatar-neon-frame">
+                    <div class="avatar-scan-line"></div>
+                    <div class="avatar-corners">
+                        <span></span><span></span><span></span><span></span>
+                    </div>
+                    <div class="avatar-image-container">
+                        <img src="assets/avatar.png" alt="Mathew John" class="avatar-img" id="avatar-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-down-hint">
+            <span class="scroll-text">SCROLL DOWN</span>
+            <div class="mouse-icon">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section py-20 section-bg-alt">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-tag">// 01. INTRODUCING MYSELF</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="neon-line"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-bio" data-aos="fade-right">
+                    <h3 class="about-greet">Engineering High Availability Solutions</h3>
+                    <p class="about-para">
+                        I am an <strong>MCA graduate</strong> with a robust technical foundation in programming, software engineering, and systems administration. My passion lies at the intersection of development and operations, focusing heavily on automation, infrastructure-as-code, and resilient cloud architectures.
+                    </p>
+                    <p class="about-para">
+                        With a deep commitment to continuous learning, I strive to eliminate operational bottlenecks, enforce security protocols, and speed up software release cycles. I am eager to apply modern DevOps tools to solve scalability challenges and implement secure, observable pipelines.
+                    </p>
+
+                    <!-- Key highlights blocks -->
+                    <div class="highlights-grid">
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-graduation-cap highlight-icon"></i>
+                            <div class="highlight-info">
+                                <h4>MCA Graduate</h4>
+                                <p>Advanced computer theory & applications</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-cloud-arrow-up highlight-icon"></i>
+                            <div class="highlight-info">
+                                <h4>Cloud Computing</h4>
+                                <p>Architecting scalable solutions</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-code highlight-icon"></i>
+                            <div class="highlight-info">
+                                <h4>Programming</h4>
+                                <p>Logic building & scripting</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-server highlight-icon"></i>
+                            <div class="highlight-info">
+                                <h4>Infrastructure</h4>
+                                <p>Virtual systems & provisioning</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-gear highlight-icon"></i>
+                            <div class="highlight-info">
+                                <h4>Automation</h4>
+                                <p>Eliminating redundant processes</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-brain highlight-icon"></i>
+                            <div class="highlight-info">
+                                <h4>Problem Solving</h4>
+                                <p>Resolving system failures rapidly</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-stats" data-aos="fade-left">
+                    <!-- Glassmorphism Stats Cards -->
+                    <div class="stats-glass-container">
+                        <div class="stat-card" data-counter-target="12">
+                            <div class="stat-icon-wrapper">
+                                <i class="fa-solid fa-cubes"></i>
+                            </div>
+                            <span class="stat-number">0</span>
+                            <span class="stat-plus">+</span>
+                            <p class="stat-label">DevOps Tools Mastered</p>
+                        </div>
+                        <div class="stat-card" data-counter-target="15">
+                            <div class="stat-icon-wrapper">
+                                <i class="fa-solid fa-code-merge"></i>
+                            </div>
+                            <span class="stat-number">0</span>
+                            <span class="stat-plus">+</span>
+                            <p class="stat-label">Automation Scripts / Projects</p>
+                        </div>
+                        <div class="stat-card" data-counter-target="500">
+                            <div class="stat-icon-wrapper">
+                                <i class="fa-solid fa-stopwatch-20"></i>
+                            </div>
+                            <span class="stat-number">0</span>
+                            <span class="stat-plus">+</span>
+                            <p class="stat-label">Hours of Server Automation</p>
+                        </div>
+                        <div class="stat-card" data-counter-target="5">
+                            <div class="stat-icon-wrapper">
+                                <i class="fa-solid fa-certificate"></i>
+                            </div>
+                            <span class="stat-number">0</span>
+                            <span class="stat-plus">+</span>
+                            <p class="stat-label">Industry Certifications</p>
+                        </div>
+                    </div>
+
+                    <!-- Cyber terminal widget -->
+                    <div class="cyber-terminal-widget">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                            <span class="terminal-title">mathew@john-devops:~</span>
+                        </div>
+                        <div class="terminal-body">
+                            <p><span class="t-prompt">$</span> cat goal.json</p>
+                            <p class="t-json">{
+  <span class="t-key">"focus"</span>: <span class="t-val">"Reliability & Automation"</span>,
+  <span class="t-key">"method"</span>: <span class="t-val">"Infrastructure-as-Code"</span>,
+  <span class="t-key">"passion"</span>: <span class="t-val">"Continuous Learning"</span>
+}</p>
+                            <p><span class="t-prompt">$</span> info --status</p>
+                            <p class="t-success">&gt;&gt; Ready to build secure cloud nodes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section py-20">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-tag">// 02. CORE COMPETENCIES</span>
+                <h2 class="section-title">My Technical Arsenal</h2>
+                <div class="neon-line"></div>
+            </div>
+
+            <!-- Skills Filters -->
+            <div class="skills-filter-buttons" data-aos="fade-up" data-aos-delay="200">
+                <button class="skills-filter-btn active" data-filter="all">ALL SKILLS</button>
+                <button class="skills-filter-btn" data-filter="devops">DEVOPS & CI/CD</button>
+                <button class="skills-filter-btn" data-filter="cloud">CLOUD & INFRASTRUCTURE</button>
+                <button class="skills-filter-btn" data-filter="coding">CODING & SYSTEMS</button>
+                <button class="skills-filter-btn" data-filter="tools">TOOLS & UTILITIES</button>
+            </div>
+
+            <!-- Skills Grid -->
+            <div class="skills-grid" data-aos="fade-up" data-aos-delay="400">
+                
+                <!-- DevOps & CI/CD Category -->
+                <div class="skill-card glass-card" data-category="devops">
+                    <div class="skill-icon-wrapper devops-glow">
+                        <i class="fa-solid fa-rotate"></i>
+                    </div>
+                    <h3 class="skill-name">CI/CD</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 85%;"></span>
+                    </div>
+                    <span class="skill-badge-text">Continuous Integration</span>
+                </div>
+
+                <div class="skill-card glass-card" data-category="devops">
+                    <div class="skill-icon-wrapper devops-glow">
+                        <i class="fa-brands fa-docker"></i>
+                    </div>
+                    <h3 class="skill-name">Docker</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 80%;"></span>
+                    </div>
+                    <span class="skill-badge-text">Containerization</span>
+                </div>
+
+                <div class="skill-card glass-card" data-category="devops">
+                    <div class="skill-icon-wrapper devops-glow learning">
+                        <i class="fa-solid fa-cubes-stacked"></i>
+                    </div>
+                    <h3 class="skill-name">Kubernetes</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 50%;"></span>
+                    </div>
+                    <span class="skill-badge-text learning-badge">Learning</span>
+                </div>
+
+                <div class="skill-card glass-card" data-category="devops">
+                    <div class="skill-icon-wrapper devops-glow learning">
+                        <i class="fa-solid fa-file-code"></i>
+                    </div>
+                    <h3 class="skill-name">Terraform</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 55%;"></span>
+                    </div>
+                    <span class="skill-badge-text learning-badge">Learning</span>
+                </div>
+
+                <div class="skill-card glass-card" data-category="devops">
+                    <div class="skill-icon-wrapper devops-glow">
+                        <i class="fa-solid fa-gauge-high"></i>
+                    </div>
+                    <h3 class="skill-name">Monitoring</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 70%;"></span>
+                    </div>
+                    <span class="skill-badge-text">Metrics & Logs</span>
+                </div>
+
+                <!-- Cloud & Infrastructure Category -->
+                <div class="skill-card glass-card" data-category="cloud">
+                    <div class="skill-icon-wrapper cloud-glow">
+                        <i class="fa-brands fa-aws"></i>
+                    </div>
+                    <h3 class="skill-name">AWS</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 75%;"></span>
+                    </div>
+                    <span class="skill-badge-text">Amazon Web Services</span>
+                </div>
+
+                <div class="skill-card glass-card" data-category="cloud">
+                    <div class="skill-icon-wrapper cloud-glow">
+                        <i class="fa-brands fa-linux"></i>
+                    </div>
+                    <h3 class="skill-name">Linux</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 85%;"></span>
+                    </div>
+                    <span class="skill-badge-text">OS Administration</span>
+                </div>
+
+                <div class="skill-card glass-card" data-category="cloud">
+                    <div class="skill-icon-wrapper cloud-glow">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h3 class="skill-name">Networking</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 70%;"></span>
+                    </div>
+                    <span class="skill-badge-text">TCP/IP & DNS</span>
+                </div>
+
+                <div class="skill-card glass-card" data-category="cloud">
+                    <div class="skill-icon-wrapper cloud-glow">
+                        <i class="fa-solid fa-cloud"></i>
+                    </div>
+                    <h3 class="skill-name">Cloud Infrastructure</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 75%;"></span>
+                    </div>
+                    <span class="skill-badge-text">Resource Management</span>
+                </div>
+
+                <div class="skill-card glass-card" data-category="cloud">
+                    <div class="skill-icon-wrapper cloud-glow">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <h3 class="skill-name">Automation</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 80%;"></span>
+                    </div>
+                    <span class="skill-badge-text">Bash & Scripting</span>
+                </div>
+
+                <!-- Coding & Systems Category -->
+                <div class="skill-card glass-card" data-category="coding">
+                    <div class="skill-icon-wrapper coding-glow">
+                        <i class="fa-brands fa-python"></i>
+                    </div>
+                    <h3 class="skill-name">Python</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 80%;"></span>
+                    </div>
+                    <span class="skill-badge-text">Programming</span>
+                </div>
+
+                <div class="skill-card glass-card" data-category="coding">
+                    <div class="skill-icon-wrapper coding-glow">
+                        <i class="fa-brands fa-java"></i>
+                    </div>
+                    <h3 class="skill-name">Java</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 75%;"></span>
+                    </div>
+                    <span class="skill-badge-text">Programming</span>
+                </div>
+
+                <div class="skill-card glass-card" data-category="coding">
+                    <div class="skill-icon-wrapper coding-glow">
+                        <i class="fa-solid fa-terminal"></i>
+                    </div>
+                    <h3 class="skill-name">C</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 70%;"></span>
+                    </div>
+                    <span class="skill-badge-text">Programming</span>
+                </div>
+
+                <div class="skill-card glass-card" data-category="coding">
+                    <div class="skill-icon-wrapper coding-glow">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <h3 class="skill-name">SQL</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 80%;"></span>
+                    </div>
+                    <span class="skill-badge-text">Database Management</span>
+                </div>
+
+                <div class="skill-card glass-card" data-category="coding">
+                    <div class="skill-icon-wrapper coding-glow">
+                        <i class="fa-brands fa-git-alt"></i>
+                    </div>
+                    <h3 class="skill-name">Git</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 85%;"></span>
+                    </div>
+                    <span class="skill-badge-text">Version Control</span>
+                </div>
+
+                <div class="skill-card glass-card" data-category="coding">
+                    <div class="skill-icon-wrapper coding-glow">
+                        <i class="fa-brands fa-github"></i>
+                    </div>
+                    <h3 class="skill-name">GitHub</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 85%;"></span>
+                    </div>
+                    <span class="skill-badge-text">Git Platforms</span>
+                </div>
+
+                <!-- Tools Category -->
+                <div class="skill-card glass-card" data-category="tools">
+                    <div class="skill-icon-wrapper tools-glow">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3 class="skill-name">VS Code</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 90%;"></span>
+                    </div>
+                    <span class="skill-badge-text">Development IDE</span>
+                </div>
+
+                <div class="skill-card glass-card" data-category="tools">
+                    <div class="skill-icon-wrapper tools-glow">
+                        <i class="fa-regular fa-file-excel"></i>
+                    </div>
+                    <h3 class="skill-name">Excel</h3>
+                    <div class="skill-level-indicator">
+                        <span class="skill-meter" style="width: 75%;"></span>
+                    </div>
+                    <span class="skill-badge-text">Data Analysis</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section id="experience" class="experience-section py-20 section-bg-alt">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-tag">// 03. PROFESSIONAL JOURNEY</span>
+                <h2 class="section-title">Experience</h2>
+                <div class="neon-line"></div>
+            </div>
+
+            <div class="experience-timeline" data-aos="fade-up" data-aos-delay="200">
+                <!-- Timeline Branch Item -->
+                <div class="timeline-item">
+                    <div class="timeline-node">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header-block">
+                            <div>
+                                <h3 class="timeline-job-title">Full Stack Development Intern</h3>
+                                <h4 class="timeline-company-name">Tech Solutions Lab</h4>
+                            </div>
+                            <span class="timeline-period-badge">Internship Duration</span>
+                        </div>
+                        <p class="timeline-description">
+                            Collaborated in an agile setting to construct, debug, and optimize interactive web interfaces. Bridged frontend layouts with databases and automated environment configurations.
+                        </p>
+                        <ul class="timeline-bullets">
+                            <li><i class="fa-solid fa-circle-check text-neon"></i> Developed fully responsive web applications using semantic HTML, CSS, and dynamic JavaScript frameworks.</li>
+                            <li><i class="fa-solid fa-circle-check text-neon"></i> Worked extensively with frontend views and backend relational databases (SQL) to design end-to-end features.</li>
+                            <li><i class="fa-solid fa-circle-check text-neon"></i> Collaborated with development squads using Git/GitHub for modular branching, code reviews, and resolving conflicts.</li>
+                            <li><i class="fa-solid fa-circle-check text-neon"></i> Improved debugging practices and system testing, minimizing system integration bottlenecks.</li>
+                        </ul>
+                        <div class="timeline-tech-tags">
+                            <span class="tech-tag">HTML5/CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Git</span>
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">Debugging</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Timeline Section -->
+    <section id="education" class="education-section py-20">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-tag">// 04. ACADEMIC FOUNDATIONS</span>
+                <h2 class="section-title">Education</h2>
+                <div class="neon-line"></div>
+            </div>
+
+            <div class="education-timeline" data-aos="fade-up" data-aos-delay="200">
+                <div class="timeline-line"></div>
+
+                <!-- MCA Degree -->
+                <div class="education-item left">
+                    <div class="edu-node">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div class="edu-content glass-card">
+                        <span class="edu-year">Completed</span>
+                        <h3>Master of Computer Applications (MCA)</h3>
+                        <p class="edu-sub">Postgraduate Program</p>
+                        <p class="edu-desc">
+                            Acquired deep knowledge in Advanced Software Engineering, Cloud Architectures, Networking Systems, Relational & Distributed Databases, and Security Practices. Integrated automation protocols during lab sessions and project development.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- BCA Degree -->
+                <div class="education-item right">
+                    <div class="edu-node">
+                        <i class="fa-solid fa-book"></i>
+                    </div>
+                    <div class="edu-content glass-card">
+                        <span class="edu-year">Completed</span>
+                        <h3>Bachelor of Computer Applications (BCA)</h3>
+                        <p class="edu-sub">Undergraduate Program</p>
+                        <p class="edu-desc">
+                            Focused on foundations of Computer Science: Algorithms, Programming in C & Java, Database Management, Operating Systems, and Web Application Development principles. Built several database management utilities.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section with Filters -->
+    <section id="projects" class="projects-section py-20 section-bg-alt">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-tag">// 05. CREATIVE ARCHITECTURES</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="neon-line"></div>
+            </div>
+
+            <!-- Project Filtering Tags -->
+            <div class="project-filters" data-aos="fade-up" data-aos-delay="200">
+                <button class="filter-btn active" data-filter="all">ALL PROJECTS</button>
+                <button class="filter-btn" data-filter="devops">DEVOPS & CLOUD</button>
+                <button class="filter-btn" data-filter="web">WEB DEVELOPMENT</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid" data-aos="fade-up" data-aos-delay="400">
+
+                <!-- Project 1: Casting Management System -->
+                <div class="project-card glass-card" data-category="web">
+                    <div class="project-img-wrapper">
+                        <img src="assets/project_casting.png" alt="Casting Management System" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="https://github.com/mathew-john-placeholder/casting-management-system" target="_blank" rel="noopener noreferrer" class="project-action-btn" aria-label="View Source on GitHub">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="project-action-btn" aria-label="View Live Demonstration">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-cat">Web Development</span>
+                            <span class="project-status">Completed</span>
+                        </div>
+                        <h3 class="project-title">Casting Management System</h3>
+                        <p class="project-desc">
+                            A centralized casting and talent ecosystem designed to manage actors, audition sequences, production crew nodes, and automated workflows, maximizing overall operational capacity.
+                        </p>
+                        <div class="project-tags">
+                            <span>HTML5/CSS3</span>
+                            <span>JavaScript</span>
+                            <span>SQL</span>
+                            <span>Git</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: AWS Kubernetes Infrastructure IaC -->
+                <div class="project-card glass-card" data-category="devops">
+                    <div class="project-img-wrapper">
+                        <img src="assets/project_aws_k8s.png" alt="AWS Infrastructure as Code" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="https://github.com/mathew-john-placeholder/terraform-aws-eks" target="_blank" rel="noopener noreferrer" class="project-action-btn" aria-label="View Source on GitHub">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="project-action-btn" aria-label="View Demo Dashboard">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-cat">DevOps & Cloud</span>
+                            <span class="project-status-learning">Learning / Demo</span>
+                        </div>
+                        <h3 class="project-title">AWS EKS Cluster Terraform Config</h3>
+                        <p class="project-desc">
+                            Infrastructure-as-Code pipeline script to provision a multi-AZ AWS Virtual Private Cloud (VPC), secure Subnets, and an Elastic Kubernetes Service (EKS) cluster with autoscaling node groups.
+                        </p>
+                        <div class="project-tags">
+                            <span>Terraform</span>
+                            <span>AWS VPC</span>
+                            <span>EKS</span>
+                            <span>Kubernetes</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Automated Docker CI/CD Pipeline -->
+                <div class="project-card glass-card" data-category="devops">
+                    <div class="project-img-wrapper">
+                        <img src="assets/project_cicd.png" alt="CI/CD Pipeline System" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="https://github.com/mathew-john-placeholder/docker-github-actions" target="_blank" rel="noopener noreferrer" class="project-action-btn" aria-label="View Source on GitHub">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="project-action-btn" aria-label="View Live Deployment">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-cat">DevOps & CI/CD</span>
+                            <span class="project-status">Completed</span>
+                        </div>
+                        <h3 class="project-title">GitOps CI/CD Deployment Flow</h3>
+                        <p class="project-desc">
+                            Implemented dynamic pipelines via GitHub Actions to automate unit testing, build secure Docker base layers, tag images, upload to Docker Hub, and notify deployment nodes.
+                        </p>
+                        <div class="project-tags">
+                            <span>GitHub Actions</span>
+                            <span>Docker</span>
+                            <span>Linux Bash</span>
+                            <span>Slack Webhooks</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section py-20">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-tag">// 06. SPECIALIZED OFFERINGS</span>
+                <h2 class="section-title">Services</h2>
+                <div class="neon-line"></div>
+            </div>
+
+            <div class="services-grid" data-aos="fade-up" data-aos-delay="200">
+                
+                <!-- Cloud Infrastructure -->
+                <div class="service-card glass-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-cloud"></i>
+                    </div>
+                    <h3>Cloud Infrastructure</h3>
+                    <p>
+                        Architecting multi-tier cloud environments on Amazon Web Services (AWS) using high security, subnetting configurations, IAM security measures, and reliable database layers.
+                    </p>
+                </div>
+
+                <!-- DevOps Automation -->
+                <div class="service-card glass-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-gears"></i>
+                    </div>
+                    <h3>DevOps Automation</h3>
+                    <p>
+                        Eliminating operational overhead through scripting (Python/Bash) and scheduled runners. Standardizing environments so applications run identically from staging to production.
+                    </p>
+                </div>
+
+                <!-- AWS Deployment -->
+                <div class="service-card glass-card">
+                    <div class="service-icon">
+                        <i class="fa-brands fa-aws"></i>
+                    </div>
+                    <h3>AWS Deployment</h3>
+                    <p>
+                        Launching services on EC2 hosts, S3 storage distribution buckets, Amazon RDS instances, and serverless compute models with scalable networking components.
+                    </p>
+                </div>
+
+                <!-- CI/CD Setup -->
+                <div class="service-card glass-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-code-branch"></i>
+                    </div>
+                    <h3>CI/CD Setup</h3>
+                    <p>
+                        Setting up automated delivery loops that execute testing frameworks, build Docker containers, lint codebase syntax, and deploy target packages smoothly.
+                    </p>
+                </div>
+
+                <!-- Linux Administration -->
+                <div class="service-card glass-card">
+                    <div class="service-icon">
+                        <i class="fa-brands fa-linux"></i>
+                    </div>
+                    <h3>Linux Administration</h3>
+                    <p>
+                        Hardening system services, mounting Docker engines, writing shell triggers, configuring firewall tables, tracking RAM/CPU performance metrics, and managing local packages.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications-section py-20 section-bg-alt">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-tag">// 07. RECOGNIZED CREDENTIALS</span>
+                <h2 class="section-title">Certifications</h2>
+                <div class="neon-line"></div>
+            </div>
+
+            <div class="certifications-grid" data-aos="fade-up" data-aos-delay="200">
+                
+                <!-- Cert 1 -->
+                <div class="cert-card glass-card">
+                    <div class="cert-img-wrapper">
+                        <img src="assets/cert_fullstack.png" alt="Full Stack Development Internship Certificate" class="cert-img">
+                    </div>
+                    <div class="cert-body">
+                        <span class="cert-issuer">TECH SOLUTIONS LAB</span>
+                        <h3>Full Stack Development Internship</h3>
+                        <p class="cert-desc">
+                            Comprehensive internship focusing on modern web stacks, logic systems, relational database interactions, version control protocols, and pipeline collaborations.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="cert-card glass-card">
+                    <div class="cert-img-wrapper">
+                        <img src="assets/cert_aws.png" alt="AWS Cloud Learning Certificate" class="cert-img">
+                    </div>
+                    <div class="cert-body">
+                        <span class="cert-issuer">AWS ACADEMY</span>
+                        <h3>AWS Learning</h3>
+                        <p class="cert-desc">
+                            Focused validation of cloud computing modules, infrastructure architectures, security protocols, container setups, storage management, and deployment strategies.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Cert 3 -->
+                <div class="cert-card glass-card">
+                    <div class="cert-img-wrapper">
+                        <img src="assets/cert_cloud.png" alt="Cloud Computing Certificate" class="cert-img">
+                    </div>
+                    <div class="cert-body">
+                        <span class="cert-issuer">ACADEMIC PROGRAM</span>
+                        <h3>Cloud Computing</h3>
+                        <p class="cert-desc">
+                            Academic certification focusing on distributed architectures, virtualization strategies, storage models, secure data storage configurations, and automation algorithms.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-20">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-tag">// 08. ESTABLISH CONNECTIVITY</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="neon-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                
+                <!-- Contact Details Card -->
+                <div class="contact-info-panel" data-aos="fade-right">
+                    <h3 class="info-title">Let's Build Something Revolutionary</h3>
+                    <p class="info-para">
+                        Have a question about my DevOps skills, cloud projects, or want to discuss a potential job opportunity? Drop a message, and I'll route it directly to my active terminal!
+                    </p>
+
+                    <div class="info-details-list">
+                        
+                        <!-- Email -->
+                        <div class="info-detail-item">
+                            <div class="detail-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="detail-content">
+                                <span>EMAIL</span>
+                                <a href="mailto:mj442827@gmail.com" class="detail-link">mj442827@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="info-detail-item">
+                            <div class="detail-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="detail-content">
+                                <span>PHONE</span>
+                                <a href="tel:+917510194221" class="detail-link">+91 7510194221</a>
+                            </div>
+                        </div>
+
+                        <!-- Location -->
+                        <div class="info-detail-item">
+                            <div class="detail-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="detail-content">
+                                <span>LOCATION</span>
+                                <span class="detail-text">Ernakulam, Kerala, India</span>
+                            </div>
+                        </div>
+
+                        <!-- LinkedIn -->
+                        <div class="info-detail-item">
+                            <div class="detail-icon">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </div>
+                            <div class="detail-content">
+                                <span>LINKEDIN</span>
+                                <a href="https://www.linkedin.com/in/mathew-john-0997b7404" target="_blank" rel="noopener noreferrer" class="detail-link">mathew-john-0997b7404</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form & Map -->
+                <div class="contact-interactive-panel" data-aos="fade-left">
+                    <form id="contact-form" class="contact-form glass-card">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-name">Name</label>
+                                <input type="text" id="form-name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email</label>
+                                <input type="email" id="form-email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Message</label>
+                            <textarea id="form-message" rows="5" placeholder="Let's collaborate on automating deployment infrastructure..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-neon-glow w-full">
+                            <span class="btn-text">Transmit Message</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        <div class="form-response-msg" id="form-response"></div>
+                    </form>
+
+                    <!-- Neon Map Placeholder -->
+                    <div class="map-placeholder-wrapper glass-card">
+                        <div class="map-overlay">
+                            <i class="fa-solid fa-satellite-dish map-icon"></i>
+                            <span>MAP NODE: ERNAKULAM, KERALA</span>
+                        </div>
+                        <!-- Embedded standard Google Map with custom filters -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125745.75942416417!2d76.22031766023307!3d9.978796843468903!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b080d514abec6bf%3A0xbd582ca506990227!2sErnakulam%2C%20Kerala!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="180" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Mathew John Location Node">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-bar">
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-name">MATHEW_JOHN</span>
+                <span class="logo-bracket">/&gt;</span>
+            </div>
+            
+            <p class="copyright-text">
+                &copy; 2026 Mathew John. All rights reserved.
+            </p>
+            
+            <p class="credit-text">
+                Designed with <i class="fa-solid fa-heart heart-beat"></i> using HTML, CSS & JavaScript.
+            </p>
+
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+
+        <!-- Back to Top Button -->
+        <button class="back-to-top-btn" id="back-to-top" aria-label="Scroll back to top">
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+    </footer>
+
+    <!-- Libraries -->
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <!-- Typed.js -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <!-- AOS Animation Library JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+    <!-- Local Script Link -->
+    <script src="script.js"></script>
+</body>
+</html>
